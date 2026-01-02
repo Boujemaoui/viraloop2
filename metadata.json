@@ -1,0 +1,7 @@
+{
+  "name": "ViraLoop",
+  "description": "AI-powered SaaS platform for viral content creation using Google Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
